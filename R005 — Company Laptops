@@ -1,0 +1,29 @@
+R005 — Company Laptops
+High · 15/25
+Risk description
+
+An attacker may exploit outdated software or missing security patches on company laptops to install malware. This could lead to data loss, credential theft or disruption of employee operations.
+
+Risk assessment
+- Asset: Company Laptops
+- Threat: Malware operator
+- Vulnerability: Outdated software and missing patches
+- Likelihood: 3 — Possible
+- Impact: 5 — Severe
+- Inherent score: 15/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Establish regular patch management.
+2. Deploy centrally managed endpoint protection.
+3. Enable full-disk encryption.
+4. Restrict unnecessary local administrator privileges.
+5. Maintain an inventory of company devices.
+6. Monitor endpoint security alerts.
+Risk owner: IT Manager
+
+Supporting department: IT
+
+Target completion: 30 days
+
+Expected outcome: Reduce malware infections and protect company devices and stored information.
