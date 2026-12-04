@@ -1,0 +1,26 @@
+Risk description
+
+A cybercriminal may exploit weak access controls or compromised credentials to gain unauthorized access to the customer database. This could expose confidential customer information and cause financial, legal and reputational damage.
+
+Risk assessment
+- Asset: Customer Database
+- Threat: Cybercriminal / unauthorized user
+- Vulnerability: Weak access controls or shared passwords
+- Likelihood: 4 — Likely
+- Impact: 5 — Severe
+- Inherent score: 20/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Implement Multi-Factor Authentication (MFA).
+2. Apply Role-Based Access Control (RBAC).
+3. Encrypt customer data at rest and in transit.
+4. Conduct periodic database access reviews.
+5. Enable database audit logging and suspicious-activity alerts.
+Risk owner: IT Manager
+
+Supporting department: IT
+
+Target completion: 30 days
+
+Expected outcome: Reduce unauthorized database access and protect customer confidentiality.
