@@ -1,0 +1,29 @@
+R009 — Public Website
+Medium · 9/25
+Risk description
+
+A cybercriminal may exploit outdated web components to compromise or deface the company's public website. This could damage the organization's reputation and interrupt customer access to online services.
+
+Risk assessment
+- Asset: Public Website
+- Threat: Cybercriminal
+- Vulnerability: Outdated web components
+- Likelihood: 3 — Possible
+- Impact: 3 — Moderate
+- Inherent score: 9/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Update website frameworks and dependencies.
+2. Conduct regular vulnerability scanning.
+3. Apply secure website configurations.
+4. Maintain regular backups.
+5. Test website restoration procedures.
+6. Monitor website integrity and availability.
+Risk owner: Development Manager
+
+Supporting department: Development and IT
+
+Target completion: 90 days
+
+Expected outcome: Reduce website compromise risk and improve service availability.
