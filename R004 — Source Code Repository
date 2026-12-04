@@ -1,0 +1,29 @@
+R004 — Source Code Repository
+Critical · 20/25
+Risk description
+
+A cybercriminal may exploit inadequate repository access restrictions to steal, modify or delete company source code. This could expose intellectual property and introduce malicious or unauthorized code changes.
+
+Risk assessment
+- Asset: Source Code Repository
+- Threat: Cybercriminal / unauthorized user
+- Vulnerability: Inadequate repository access restrictions
+- Likelihood: 4 — Likely
+- Impact: 5 — Severe
+- Inherent score: 20/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Enforce MFA for repository accounts.
+2. Apply least-privilege repository permissions.
+3. Enable branch protection.
+4. Require peer review before merging code.
+5. Review repository access regularly.
+6. Monitor repository activity and suspicious changes.
+Risk owner: Development Manager
+
+Supporting department: Development and IT
+
+Target completion: 30 days
+
+Expected outcome: Protect source code confidentiality and integrity and prevent unauthorized modifications.
