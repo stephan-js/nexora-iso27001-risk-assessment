@@ -1,0 +1,28 @@
+R002 — Employee Records
+High · 12/25
+Risk description
+
+An employee with excessive access permissions may access confidential employee records without a legitimate business requirement. This could result in exposure or unauthorized modification of personal information.
+
+Risk assessment
+- Asset: Employee Records
+- Threat: Malicious or careless insider
+- Vulnerability: Excessive user permissions
+- Likelihood: 3 — Possible
+- Impact: 4 — Major
+- Inherent score: 12/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Implement RBAC for HR records.
+2. Restrict access to authorized HR employees.
+3. Conduct regular access reviews.
+4. Remove access when employees change roles or leave.
+5. Enable audit logging for sensitive record access.
+Risk owner: HR Manager
+
+Supporting department: IT
+
+Target completion: 30 days
+
+Expected outcome: Prevent unnecessary employee access and improve confidentiality of HR information.
