@@ -1,0 +1,29 @@
+R007 — Cloud Infrastructure
+High · 15/25
+Risk description
+
+An unauthorized user may exploit misconfigured cloud permissions to access confidential information or disrupt cloud services. This could result in data exposure, service interruption and financial losses.
+
+Risk assessment
+- Asset: Cloud Infrastructure
+- Threat: External attacker / unauthorized user
+- Vulnerability: Misconfigured cloud permissions
+- Likelihood: 3 — Possible
+- Impact: 5 — Severe
+- Inherent score: 15/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Implement least-privilege Identity and Access Management (IAM).
+2. Review cloud permissions regularly.
+3. Enable cloud configuration monitoring.
+4. Enforce MFA for privileged cloud accounts.
+5. Establish secure cloud configuration baselines.
+6. Enable alerts for suspicious cloud activity.
+Risk owner: IT Manager
+
+Supporting department: IT
+
+Target completion: 30 days
+
+Expected outcome: Reduce unauthorized cloud access and improve cloud infrastructure security.
