@@ -1,0 +1,28 @@
+R006 — Corporate Email System
+High · 16/25
+Risk description
+
+A phishing attacker may trick an employee into revealing their email credentials and use the compromised account to access company communications. This could result in data exposure, account takeover or business email fraud.
+
+Risk assessment
+- Asset: Corporate Email System
+- Threat: Phishing attacker
+- Vulnerability: Lack of MFA
+- Likelihood: 4 — Likely
+- Impact: 4 — Major
+- Inherent score: 16/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Enforce MFA for corporate email accounts.
+2. Configure anti-phishing and email filtering protections.
+3. Enable suspicious sign-in alerts.
+4. Conduct employee phishing-awareness training.
+5. Establish an account-compromise response procedure.
+Risk owner: IT Manager
+
+Supporting department: IT and HR
+
+Target completion: 30 days
+
+Expected outcome: Reduce phishing-related account compromise and protect corporate communications.
