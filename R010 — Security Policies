@@ -1,0 +1,28 @@
+R010 — Security Policies
+Medium · 6/25
+Risk description
+
+An employee without a valid business need may access or modify internal security policies because of excessive document permissions. This could result in unauthorized policy changes or disclosure of sensitive security procedures.
+
+Risk assessment
+- Asset: Security Policies
+- Threat: Unauthorized employee
+- Vulnerability: Excessive document access permissions
+- Likelihood: 2 — Unlikely
+- Impact: 3 — Moderate
+- Inherent score: 6/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Restrict access to the policy repository by role.
+2. Enable document version history.
+3. Assign owners to security policies.
+4. Conduct periodic access reviews.
+5. Maintain approval and revision records.
+Risk owner: GRC Manager
+
+Supporting department: GRC and IT
+
+Target completion: 90 days
+
+Expected outcome: Protect policy documents from unauthorized access and modification.
