@@ -1,0 +1,29 @@
+R008 — Network Infrastructure
+High · 12/25
+Risk description
+
+A network attacker may exploit unpatched network devices to gain unauthorized access to the company network or disrupt network services. This could affect business operations and expose internal systems.
+
+Risk assessment
+- Asset: Network Infrastructure
+- Threat: Network attacker
+- Vulnerability: Unpatched network devices
+- Likelihood: 3 — Possible
+- Impact: 4 — Major
+- Inherent score: 12/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Maintain an inventory of network devices.
+2. Apply security patches and firmware updates.
+3. Restrict access to network administration interfaces.
+4. Review firewall rules regularly.
+5. Implement network monitoring.
+6. Use network segmentation where appropriate.
+Risk owner: IT Manager
+
+Supporting department: IT
+
+Target completion: 60 days
+
+Expected outcome: Reduce unauthorized network access and improve network availability.
