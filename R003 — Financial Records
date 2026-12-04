@@ -1,0 +1,28 @@
+R003 — Financial Records
+High · 15/25
+Risk description
+
+A fraudster or malicious insider may exploit weak transaction verification procedures to make unauthorized payments or manipulate financial records. This could cause financial losses and inaccurate accounting information.
+
+Risk assessment
+- Asset: Financial Records
+- Threat: Fraudster / malicious insider
+- Vulnerability: Lack of transaction verification
+- Likelihood: 3 — Possible
+- Impact: 5 — Severe
+- Inherent score: 15/25
+Treatment decision: Mitigate.
+
+Proposed mitigation controls
+1. Implement multi-level payment approval.
+2. Apply Separation of Duties (SoD).
+3. Require independent verification of sensitive transactions.
+4. Maintain financial audit logs.
+5. Conduct regular account reconciliation.
+Risk owner: Finance Manager
+
+Supporting department: Finance and IT
+
+Target completion: 30 days
+
+Expected outcome: Reduce financial fraud and prevent unauthorized financial transactions.
